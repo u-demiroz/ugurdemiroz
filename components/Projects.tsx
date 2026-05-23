@@ -29,7 +29,7 @@ const PROJECTS: Project[] = [
     name: "TrivAir",
     tagline: "Havacılık Bilgi Yarışması",
     description: "Havacılık meraklıları için asenkron çok oyunculu bilgi yarışması. Havalimanı kodları, uçak tipleri, havayolu logoları, rotalar — 6 kategori, binlerce soru.",
-    tags: ["iOS", "Çok Oyunculu", "Oyun", "Havacılık"],
+    tags: ["iOS", "Android", "Çok Oyunculu", "Oyun", "Havacılık"],
     url: "https://trivair.app",
     accent: "#0ea5e9",
     emoji: "✈️",
